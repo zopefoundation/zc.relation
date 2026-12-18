@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zc.relation"
-version = "3.1.dev0"
+version = "3.1"
 description = "Index intransitive and transitive n-ary relationships."
 license = "ZPL-2.1"
 classifiers = [
