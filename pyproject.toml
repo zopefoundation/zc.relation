@@ -7,6 +7,46 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+[project]
+name = "zc.relation"
+version = "3.1.dev0"
+description = "Index intransitive and transitive n-ary relationships."
+license = "ZPL-2.1"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+]
+dynamic = ["readme"]
+requires-python = ">=3.11"
+authors = [
+    {name = "Gary Poster",email = "zope-dev@zope.dev"},
+]
+maintainers = [
+    {name = "Plone Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+dependencies = [
+    "BTrees",
+    "zope.interface",
+    "zope.testing",
+]
+keywords = ["zope", "zope3", "relation"]
+
+[project.optional-dependencies]
+test = [
+    "zc.relationship >= 2",
+    "ZODB",
+]
+
+[project.urls]
+Source = "https://github.com/zopefoundation/zc.relation"
+Issues = "https://github.com/zopefoundation/zc.relation/issues"
+Changelog = "https://raw.githubusercontent.com/zopefoundation/zc.relation/master/CHANGES.rst"
+
 [tool.coverage.run]
 branch = true
 source = ["zc.relation"]
@@ -29,3 +69,6 @@ exclude_lines = [
 
 [tool.coverage.html]
 directory = "parts/htmlcov"
+
+[tool.setuptools.dynamic]
+readme = {file = [ "src/zc/relation/README.rst", "src/zc/relation/tokens.rst", "src/zc/relation/searchindex.rst", "src/zc/relation/optimization.rst", "CHANGES.rst"]}
