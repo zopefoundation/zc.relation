@@ -72,3 +72,8 @@ directory = "parts/htmlcov"
 
 [tool.setuptools.dynamic]
 readme = {file = [ "src/zc/relation/README.rst", "src/zc/relation/tokens.rst", "src/zc/relation/searchindex.rst", "src/zc/relation/optimization.rst", "CHANGES.rst"]}
+
+[tool.zest-releaser]
+create-wheel = false
+extra-message = ""
+upload-pypi = false
